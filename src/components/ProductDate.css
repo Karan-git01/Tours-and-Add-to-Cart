@@ -1,0 +1,24 @@
+.product-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #2a2a2a;
+  color: #ffffff;
+  padding: 8px;
+  border-radius: 8px;
+  min-width: 70px;
+}
+
+.product-date__month {
+  font-size: 0.7rem;
+}
+
+.product-date__day {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.product-date__year {
+  font-size: 0.7rem;
+}
